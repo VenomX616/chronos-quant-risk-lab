@@ -1,0 +1,44 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated raw data
+data/raw/*.csv
+
+# Generated processed data
+data/processed/*.csv
+
+# Generated reports
+outputs/reports/*.csv
+
+# Generated plots and interactive HTML
+outputs/plots/*.png
+outputs/plots/*.html
+
+# Model/cache directories
+.cache/
+huggingface/
+models/
+
+# Logs
+*.log

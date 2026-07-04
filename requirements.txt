@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+yfinance
+torch
+transformers
+accelerate
+sentencepiece
+chronos-forecasting
+plotly
+streamlit
